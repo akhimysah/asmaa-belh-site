@@ -1985,11 +1985,17 @@ body.menu-open .section-rail { opacity: 0; pointer-events: none; }
 .section-light .link-arrow { color: #16110f; border-bottom-color: #b08d47; }
 .section-light .link-arrow:hover { color: #8a6a2c; }
 /* Portrait fondu dans le fond : pas de cadre, bords en dégradé */
-.section-light .photo.media { border: 0; background: transparent; box-shadow: none;
+.section-light .photo.media, .photo.media.photo-fondu { border: 0; background: transparent; box-shadow: none;
   -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 14%, #000 86%, transparent 100%), linear-gradient(to bottom, transparent 0%, #000 8%, #000 80%, transparent 100%);
   -webkit-mask-composite: source-in;
   mask-image: linear-gradient(to right, transparent 0%, #000 14%, #000 86%, transparent 100%), linear-gradient(to bottom, transparent 0%, #000 8%, #000 80%, transparent 100%);
   mask-composite: intersect; }
+
+/* Photo de groupe : cadrage paysage resserré sur le groupe (sans le premier plan), léger zoom */
+.photo.media.photo-groupe { aspect-ratio: 4 / 3; }
+.photo-groupe img { object-position: 50% 49%; transform: scale(1.15); }
+/* Photo de l'immersion : format carré centré sur le cercle, pour que tout le groupe reste hors du fondu */
+.photo-cercle img { object-position: 37% 50%; }
 
 /* Plus aucun numéro affiché sur le site */
 .num { display: none !important; }
