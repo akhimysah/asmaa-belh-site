@@ -1895,7 +1895,7 @@ body:not(.has-banner) .site-header { top: 0; }
 }
 @media (max-width: 860px) {
   .hero-page .hero-media:has(.photo-banner)::after { background: linear-gradient(180deg, rgba(11,10,10,0.55) 0%, rgba(11,10,10,0.78) 35%, rgba(11,10,10,0.9) 70%, var(--noir) 100%); }
-  .hero-page .hero-media .photo-banner img { object-position: 72% 50%; }
+  .hero-page .hero-media .photo-banner img { object-position: 6% 50%; }
 }
 
 /* Repère « Aller au contenu » : hors de la grille des en-têtes */
